@@ -1,0 +1,13 @@
+Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+= RESTART: C:/Users/HotHa/OneDrive/Desktop Apps (manually installed)/Word Documents/coding/testing python/dumb class bullshit.py
+Hello World
+Wow, this is fun!
+HIiiii, what is your name Jay
+Well Hell, nice to meet you, Jay
+It sure is raining cats and dogs
+I am guessing the f makes it to where the computer knows that the s, c, and d is a funtion, meaning that they are all references from something
+out of the present command line. Taking away the input I originally had in the first script, helped in preventing the variables from being printed. I
+am guessing that adding the input is something that helps the command be printed out long with it's own variable. adding in the # helps the computer get more
+context that I am already not able to put into the command line without fucking shit up.
